@@ -12,7 +12,7 @@ pipeline {
         }
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\Anil L\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
+                bat '"C:\\Users\\Anil L\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" --version'
             }
         }
         stage('3. Build & Tag Docker Image') {
